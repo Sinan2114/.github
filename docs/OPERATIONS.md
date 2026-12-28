@@ -55,7 +55,7 @@ Source of truth: [`.github/labels.yml`](../.github/labels.yml) · sync: `python 
 
 ## Translations
 
-Policy in [AGENTS.md](../AGENTS.md#translation-policy-cubrid-lab-org): English README is canonical; Korean README translation synchronization is required, with a maintainer-approved, recorded `translations-deferred` exception. de/hi/ru/zh remain community translations with advisory drift warnings and optional follow-up PRs. This policy does not depend on contest dates. Every translated file carries a sync marker blockquote.
+Policy in [AGENTS.md](../AGENTS.md#translation-checks-in-participating-repositories-informational): English README is canonical; Korean README translation synchronization is required, with a maintainer-approved, recorded `translations-deferred` exception. de/hi/ru/zh remain community translations with advisory drift warnings and optional follow-up PRs. This policy does not depend on contest dates. Every translated file carries a sync marker blockquote.
 
 ## Licensing & attribution (verified 2026-09)
 
