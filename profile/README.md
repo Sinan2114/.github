@@ -68,29 +68,29 @@ Version badges show each project's latest published release (PyPI, npm or GitHub
 
 | Repository | Role | Version | Description | Status |
 |---|---|---|---|---|
-| **[cubrid-client](https://github.com/cubrid-lab/cubrid-client)** | Driver | [![npm](https://img.shields.io/npm/v/cubrid-client)](https://www.npmjs.com/package/cubrid-client) ![beta](https://img.shields.io/badge/-beta-blue) | TypeScript-first async client; production readiness under review ([release criteria](https://github.com/cubrid-lab/cubrid-client/issues/120)) | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/cubrid-client/ci.yml?label=tests)](https://github.com/cubrid-lab/cubrid-client/actions) |
-| **[drizzle-cubrid](https://github.com/cubrid-lab/drizzle-cubrid)** | ORM | [![npm](https://img.shields.io/npm/v/drizzle-cubrid)](https://www.npmjs.com/package/drizzle-cubrid) ![beta](https://img.shields.io/badge/-beta-blue) | Drizzle ORM dialect with type-safe schema | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/drizzle-cubrid/ci.yml?label=tests)](https://github.com/cubrid-lab/drizzle-cubrid/actions) |
+| **[cubrid-client](https://github.com/cubrid-lab/cubrid-client)** | Driver | [![npm](https://img.shields.io/npm/v/cubrid-client)](https://www.npmjs.com/package/cubrid-client) ![1.x](https://img.shields.io/badge/-1.x-blue) | TypeScript-first async client, 1.x with semantic versioning; not certified as production-ready ([support matrix](https://github.com/cubrid-lab/cubrid-client/blob/main/docs/SUPPORT_MATRIX.md)) | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/cubrid-client/ci.yml?label=tests)](https://github.com/cubrid-lab/cubrid-client/actions) |
+| **[drizzle-cubrid](https://github.com/cubrid-lab/drizzle-cubrid)** | ORM | [![npm](https://img.shields.io/npm/v/drizzle-cubrid)](https://www.npmjs.com/package/drizzle-cubrid) ![beta](https://img.shields.io/badge/-beta-blue) | Drizzle ORM dialect with its own CUBRID SQL compiler; tested on CUBRID 11.2 and 11.4. Pre-1.0: the API can change and production use is not signed off ([compatibility](https://github.com/cubrid-lab/drizzle-cubrid/blob/main/docs/COMPATIBILITY.md)) | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/drizzle-cubrid/ci.yml?label=tests)](https://github.com/cubrid-lab/drizzle-cubrid/actions) |
 
 ### Go
 
 | Repository | Role | Version | Description | Status |
 |---|---|---|---|---|
-| **[cubrid-go](https://github.com/cubrid-lab/cubrid-go)** | Driver | [![release](https://img.shields.io/github/v/release/cubrid-lab/cubrid-go)](https://github.com/cubrid-lab/cubrid-go/releases) ![beta](https://img.shields.io/badge/-beta-blue) | Pure Go `database/sql` driver | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/cubrid-go/ci.yml?label=tests)](https://github.com/cubrid-lab/cubrid-go/actions) |
-| **[gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid)** | ORM | [![release](https://img.shields.io/github/v/release/cubrid-lab/gorm-cubrid)](https://github.com/cubrid-lab/gorm-cubrid/releases) ![alpha](https://img.shields.io/badge/-alpha-red) | GORM dialect for CUBRID | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/gorm-cubrid/ci.yml?label=tests)](https://github.com/cubrid-lab/gorm-cubrid/actions) |
+| **[cubrid-go](https://github.com/cubrid-lab/cubrid-go)** | Driver | [![release](https://img.shields.io/github/v/release/cubrid-lab/cubrid-go)](https://github.com/cubrid-lab/cubrid-go/releases) ![beta](https://img.shields.io/badge/-beta-blue) | Pure Go `database/sql` driver. CI: CUBRID 11.4 | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/cubrid-go/ci.yml?label=tests)](https://github.com/cubrid-lab/cubrid-go/actions) |
+| **[gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid)** | ORM | [![release](https://img.shields.io/github/v/release/cubrid-lab/gorm-cubrid)](https://github.com/cubrid-lab/gorm-cubrid/releases) ![alpha](https://img.shields.io/badge/-alpha-red) | GORM dialect for CUBRID. CI: CUBRID 11.4 | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/gorm-cubrid/ci.yml?label=tests)](https://github.com/cubrid-lab/gorm-cubrid/actions) |
 
 ### Rust
 
 | Repository | Role | Version | Description | Status |
 |---|---|---|---|---|
 | **[cubrid-rs](https://github.com/cubrid-lab/cubrid-rs)** | Driver | [![release](https://img.shields.io/github/v/release/cubrid-lab/cubrid-rs)](https://github.com/cubrid-lab/cubrid-rs/releases) ![alpha](https://img.shields.io/badge/-alpha-red) | Async Rust driver (pure Rust, no FFI) | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/cubrid-rs/ci.yml?label=tests)](https://github.com/cubrid-lab/cubrid-rs/actions) |
-| **[sea-orm-cubrid](https://github.com/cubrid-lab/sea-orm-cubrid)** | ORM | [![release](https://img.shields.io/github/v/release/cubrid-lab/sea-orm-cubrid)](https://github.com/cubrid-lab/sea-orm-cubrid/releases) ![alpha](https://img.shields.io/badge/-alpha-red) | SeaORM backend for CUBRID | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/sea-orm-cubrid/ci.yml?label=tests)](https://github.com/cubrid-lab/sea-orm-cubrid/actions) |
+| **[sea-orm-cubrid](https://github.com/cubrid-lab/sea-orm-cubrid)** | ORM | [![release](https://img.shields.io/github/v/release/cubrid-lab/sea-orm-cubrid)](https://github.com/cubrid-lab/sea-orm-cubrid/releases) ![alpha](https://img.shields.io/badge/-alpha-red) | Experimental SeaORM proxy adapter, paused: it generates MySQL SQL and sends it over a CUBRID connection, so it is not a CUBRID-native backend, and reliable transactions are not established ([#28](https://github.com/cubrid-lab/sea-orm-cubrid/issues/28), [#32](https://github.com/cubrid-lab/sea-orm-cubrid/issues/32)) | [![Tests](https://img.shields.io/github/actions/workflow/status/cubrid-lab/sea-orm-cubrid/ci.yml?label=tests)](https://github.com/cubrid-lab/sea-orm-cubrid/actions) |
 | **[diesel-cubrid](https://github.com/cubrid-lab/diesel-cubrid)** | ORM | not yet published | Planned Diesel backend built on `cubrid-rs`; no crate or verified support target yet | ![planned](https://img.shields.io/badge/-planned%2C%20pre--development-lightgrey) |
 
 ### Tools & Resources
 
 | Repository | Description | Status |
 |---|---|---|
-| **[cubrid-cookbook-python](https://github.com/cubrid-lab/cubrid-cookbook-python)** | Production-ready Python examples — quickstarts, migration guides, templates | ![active](https://img.shields.io/badge/-active%20development-yellow) |
+| **[cubrid-cookbook-python](https://github.com/cubrid-lab/cubrid-cookbook-python)** | Python examples — quickstarts, migration guides, templates. [What is tested on CUBRID](https://github.com/cubrid-lab/cubrid-cookbook-python/blob/main/SUPPORT_MATRIX.md) | ![active](https://img.shields.io/badge/-active%20development-yellow) |
 | **[cubrid-cookbook-typescript](https://github.com/cubrid-lab/cubrid-cookbook-typescript)** | TypeScript examples — first connection, transactions, and a typed order API with Drizzle | ![active](https://img.shields.io/badge/-active%20development-yellow) |
 | **[cubrid-cookbook-rust](https://github.com/cubrid-lab/cubrid-cookbook-rust)** | Rust examples built on `cubrid-rs`; no runnable recipe yet | ![planned](https://img.shields.io/badge/-planned%2C%20pre--development-lightgrey) |
 | **[cubrid-benchmark](https://github.com/cubrid-lab/cubrid-benchmark)** | Scientific benchmark suite — reproducible experiments, automated comparison | ![active](https://img.shields.io/badge/-active%20development-yellow) |
@@ -111,14 +111,16 @@ Version badges show each project's latest published release (PyPI, npm or GitHub
 
 ## Getting Started
 
-> **New to CUBRID?** Start with the [Python Cookbook](https://github.com/cubrid-lab/cubrid-cookbook-python) — quickstarts, migration guides, and production templates.
+> **New to CUBRID?** Start with the [Python Cookbook](https://github.com/cubrid-lab/cubrid-cookbook-python) — quickstarts, migration guides, and application templates.
 
 **Choose your language:**
 
 - **Python**: [`sqlalchemy-cubrid`](https://github.com/cubrid-lab/sqlalchemy-cubrid) (ORM), [`pycubrid`](https://github.com/cubrid-lab/pycubrid) (driver), or [`cubrid-mcp-server`](https://github.com/cubrid-lab/cubrid-mcp-server) (MCP/LLM)
-- **TypeScript/Node.js**: [`drizzle-cubrid`](https://github.com/cubrid-lab/drizzle-cubrid) (ORM) or [`cubrid-client`](https://github.com/cubrid-lab/cubrid-client) (driver)
-- **Go**: [`gorm-cubrid`](https://github.com/cubrid-lab/gorm-cubrid) (ORM) or [`cubrid-go`](https://github.com/cubrid-lab/cubrid-go) (driver)
-- **Rust**: [`sea-orm-cubrid`](https://github.com/cubrid-lab/sea-orm-cubrid) (ORM) or [`cubrid-rs`](https://github.com/cubrid-lab/cubrid-rs) (driver)
+- **TypeScript/Node.js**: [`drizzle-cubrid`](https://github.com/cubrid-lab/drizzle-cubrid) (ORM, beta) or [`cubrid-client`](https://github.com/cubrid-lab/cubrid-client) (driver, 1.x)
+- **Go**: [`gorm-cubrid`](https://github.com/cubrid-lab/gorm-cubrid) (ORM, alpha) or [`cubrid-go`](https://github.com/cubrid-lab/cubrid-go) (driver, beta)
+- **Rust**: [`cubrid-rs`](https://github.com/cubrid-lab/cubrid-rs) (driver, alpha). There is no CUBRID-native Rust ORM yet; [`diesel-cubrid`](https://github.com/cubrid-lab/diesel-cubrid) is planned
+
+The Python driver and SQLAlchemy dialect are the stable packages. Before you use any other package in production, check what is tested: the tables above, its README and its support documents.
 
 Each repository includes setup instructions, API documentation, and examples.
 
