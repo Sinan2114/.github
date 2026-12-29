@@ -11,7 +11,7 @@ Fails (exit 1) when:
 Usage:
   python scripts/check_profile_drift.py [--readme PATH] [--offline] [--report FILE]
 
---offline runs only the version check (no GitHub API calls).
+--offline runs the local profile checks (no GitHub API calls).
 GITHUB_TOKEN or GH_TOKEN, when set, authenticates the API calls.
 Standard library only.
 """
@@ -80,6 +80,7 @@ def org_public_repos() -> list[dict]:
 def check(text: str, offline: bool) -> list[str]:
     problems: list[str] = []
     listed: list[str] = []
+    first_lines: dict[str, int] = {}
     for number, line in projects_rows(text):
         for version in VERSION_RE.findall(line):
             problems.append(
@@ -88,7 +89,16 @@ def check(text: str, offline: bool) -> list[str]:
             )
         match = REPO_CELL_RE.match(line)
         if match:
-            listed.append(match.group(1))
+            name = match.group(1)
+            identity = name.casefold()
+            if identity in first_lines:
+                problems.append(
+                    f"line {number}: duplicate repository `{ORG}/{name}` "
+                    f"(first listed on line {first_lines[identity]})"
+                )
+            else:
+                first_lines[identity] = number
+                listed.append(name)
 
     if not listed:
         problems.append("no repository rows found in the Projects section")
