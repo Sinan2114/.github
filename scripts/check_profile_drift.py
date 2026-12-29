@@ -2,6 +2,7 @@
 """Check the organization profile (profile/README.md) for facts that go stale.
 
 Fails (exit 1) when:
+  * a repository appears more than once in the Projects tables, ignoring case;
   * a table row in the "## Projects" section states a hard-coded version
     (``v<digits>.<digits>.<digits>``) instead of a live badge;
   * a repository listed in those tables is missing, archived or renamed;
